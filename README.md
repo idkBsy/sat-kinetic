@@ -160,7 +160,7 @@ chmod +x scripts/stress_test.sh
 
 ---
 
-## 🗑️ COMPLETE UNINSTALLATION & FORENSIC PURGE
+## COMPLETE UNINSTALLATION & FORENSIC PURGE
 
 If you need to completely scrub this system and its data from your machine, follow these steps exactly:
 
