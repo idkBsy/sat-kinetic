@@ -1,0 +1,7 @@
+# SUMMARY: Git ignore rules for SAT-KINETIC
+/target
+/bin
+*.iq
+*.o
+*.hip.o
+.env

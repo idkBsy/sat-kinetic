@@ -1,0 +1,23 @@
+# SUMMARY: Rust workspace manifest with strict panic and optimization profiles.
+
+[package]
+name = "sat-kinetic"
+version = "0.1.0"
+edition = "2021"
+
+[profile.release]
+panic = "abort"
+lto = "fat"
+codegen-units = 1
+opt-level = 3
+
+[dependencies]
+tokio = { version = "1", features = ["full", "signal"] }
+clap = { version = "4", features = ["derive"] }
+libc = "0.2"
+ndarray = "0.15"
+ratatui = "0.26"
+serde_json = "1.0"
+dashmap = "6.1.0"
+crossterm = "0.29.0"
+nix = { version = "0.31.3", features = ["mman"] }
